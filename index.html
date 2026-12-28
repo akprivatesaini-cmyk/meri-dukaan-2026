@@ -1,277 +1,1598 @@
 
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roopchand Saini | Vegetable Wholesale</title>
+<title>Roopchand Saini | Vegetable Wholesale & Aadhatiya</title>
+<meta name="description" content="Roopchand Saini Vegetable Wholesale and Aadhatiya business, Sonkher Kerli, Alwar, Rajasthan.">
+<meta name="theme-color" content="#103b29">
 
 <style>
+:root {
+  --green: #103b29;
+  --dark: #08271b;
+  --light: #f5f8f1;
+  --gold: #d8b45c;
+  --white: #ffffff;
+  --text: #26352c;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-html { scroll-behavior: smooth; }
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, sans-serif;
-  background: #f6f8f2;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.6;
 }
-header {
-  background: #123c28;
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+.topbar {
+  background: var(--dark);
   color: white;
-  padding: 20px 7%;
+  padding: 9px 0;
+  font-size: 13px;
+}
+
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+header {
+  background: var(--green);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px #0002;
+}
+
+.navbar {
+  min-height: 78px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+  gap: 20px;
 }
+
 .logo {
-  color: #e8c66a;
-  font-size: 23px;
-  font-weight: bold;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 1px;
 }
-nav a {
+
+.logo small {
+  display: block;
   color: white;
-  text-decoration: none;
-  margin: 10px;
+  font-size: 10px;
+  letter-spacing: 3px;
 }
-nav a:hover { color: #e8c66a; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  color: white;
+  font-size: 27px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
 
 .hero {
-  min-height: 570px;
+  min-height: 650px;
   background:
-    linear-gradient(90deg,#092f20dd,#00000044),
-    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600")
+    linear-gradient(90deg, #061f16ed 0%, #0b3525cc 48%, #0005 100%),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1800")
     center/cover;
   display: flex;
   align-items: center;
-  padding: 70px 8%;
   color: white;
 }
-.hero-content { max-width: 650px; }
-.hero h1 {
-  color: #f0d27a;
-  font-size: clamp(38px,6vw,65px);
-  margin: 20px 0;
+
+.hero-content {
+  max-width: 760px;
+  padding: 100px 0;
 }
-.hero h2 { font-size: 26px; }
-.hero p {
-  font-size: 18px;
-  line-height: 1.8;
-  margin-top: 15px;
-}
-.btn {
-  display: inline-block;
-  background: #d9ae45;
-  color: #173a27;
-  padding: 14px 23px;
-  margin: 25px 8px 0 0;
-  border-radius: 7px;
-  text-decoration: none;
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 13px;
   font-weight: bold;
 }
-.whatsapp {
-  background: #20bd65;
-  color: white;
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 82px);
+  line-height: 1.1;
+  margin: 20px 0;
 }
-.about,.vegetables,.contact {
-  padding: 75px 8%;
-  text-align: center;
+
+.hero h1 span {
+  color: var(--gold);
 }
-section h2 {
-  color: #17472e;
-  font-size: 34px;
+
+.hero h2 {
+  font-size: clamp(20px, 3vw, 30px);
   margin-bottom: 20px;
 }
-.about p,.vegetables>p {
-  max-width: 800px;
-  margin: auto;
+
+.hero p {
+  max-width: 650px;
+  color: #e4eee6;
+  font-size: 17px;
   line-height: 1.9;
-  color: #666;
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 25px;
-  margin: 40px 0;
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
 }
-.card {
-  background: white;
-  border-radius: 13px;
-  overflow: hidden;
-  box-shadow: 0 5px 20px #00000012;
+
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 5px;
+  font-weight: bold;
   transition: .3s;
+  cursor: pointer;
 }
-.card:hover { transform: translateY(-7px); }
-.card img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
+
+.btn:hover {
+  transform: translateY(-3px);
 }
-.card h3 {
-  color: #17472e;
-  padding: 20px;
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--dark);
 }
-.business {
-  background: #17472e;
-  padding: 75px 8%;
-  text-align: center;
+
+.btn-outline {
+  border: 1px solid white;
   color: white;
 }
-.business h2,.business h3 { color: #f0d27a; }
-.business-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
-  gap: 25px;
-  margin-top: 35px;
+
+.btn-green {
+  background: #13884c;
+  color: white;
 }
-.business-grid div {
-  padding: 30px;
-  background: #ffffff12;
-  border: 1px solid #ffffff30;
+
+.section {
+  padding: 90px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title span {
+  color: #b18c35;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.section-title h2 {
+  color: var(--green);
+  font-size: clamp(28px, 4vw, 43px);
+  margin: 12px 0;
+}
+
+.section-title p {
+  color: #718078;
+  max-width: 700px;
+  margin: auto;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
   border-radius: 12px;
 }
-.business-grid p { margin-top: 12px; }
-.contact { background: white; }
-.contact h3 {
-  color: #17472e;
-  margin: 20px;
+
+.about-content h2 {
+  font-size: 35px;
+  color: var(--green);
+  margin-bottom: 20px;
 }
-.contact p { line-height: 2.2; }
-footer {
-  background: #102d20;
+
+.about-content p {
+  color: #69766e;
+  margin-bottom: 16px;
+}
+
+.check-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.check-list li {
+  padding: 8px 0;
+}
+
+.check-list li::before {
+  content: "✓ ";
+  color: #14884c;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.stats {
+  background: var(--green);
+  padding: 45px 0;
   color: white;
-  text-align: center;
-  padding: 30px;
-  line-height: 2;
 }
-@media(max-width:600px) {
-  header {
-    justify-content: center;
-    text-align: center;
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 27px;
+  color: var(--gold);
+}
+
+.stat p {
+  font-size: 13px;
+  color: #e0e9e2;
+}
+
+.catalog {
+  background: #fff;
+}
+
+.search-box {
+  max-width: 550px;
+  margin: 0 auto 35px;
+  display: flex;
+  background: white;
+  border: 1px solid #dbe2dc;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-box button {
+  padding: 0 22px;
+  border: none;
+  background: var(--green);
+  color: white;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.filter-btn {
+  padding: 10px 17px;
+  background: #edf2ed;
+  border: 1px solid #dce5dd;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--green);
+  color: white;
+}
+
+.vegetable-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 23px;
+}
+
+.veg-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e7ece7;
+  box-shadow: 0 5px 18px #00000008;
+  transition: .3s;
+}
+
+.veg-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px #0002;
+}
+
+.veg-card img {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.veg-info {
+  padding: 17px;
+}
+
+.veg-info h3 {
+  color: var(--green);
+  margin-bottom: 5px;
+}
+
+.veg-info p {
+  color: #7c887f;
+  font-size: 13px;
+}
+
+.veg-info a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #15834a;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.empty {
+  text-align: center;
+  display: none;
+  padding: 30px;
+}
+
+.business {
+  background: #edf3eb;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.business-card {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 10px;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 5px 20px #00000009;
+}
+
+.business-card .icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.business-card h3 {
+  color: var(--green);
+  margin-bottom: 12px;
+}
+
+.business-card p {
+  color: #758078;
+  font-size: 14px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.process {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.process .number {
+  width: 55px;
+  height: 55px;
+  background: var(--green);
+  color: var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin: auto auto 17px;
+}
+
+.process h3 {
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.process p {
+  color: #748077;
+  font-size: 13px;
+}
+
+.gallery {
+  background: #fff;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 9px;
+  transition: .3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.025);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.why-card {
+  padding: 28px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px #00000008;
+}
+
+.why-card h3 {
+  color: var(--green);
+  margin: 10px 0;
+}
+
+.why-card p {
+  color: #77837a;
+  font-size: 14px;
+}
+
+.cta {
+  background:
+    linear-gradient(#092b1ddd,#092b1ddd),
+    url("https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1400")
+    center/cover;
+  text-align: center;
+  color: white;
+  padding: 85px 20px;
+}
+
+.cta h2 {
+  font-size: clamp(28px, 4vw, 43px);
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.cta p {
+  max-width: 650px;
+  margin: auto;
+  color: #e3ebe4;
+}
+
+.faq-list {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-item {
+  background: white;
+  margin-bottom: 12px;
+  border: 1px solid #e5ebe5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.faq-question {
+  padding: 19px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  color: var(--green);
+  font-weight: bold;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 19px 20px;
+  color: #778078;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+.contact {
+  background: #fff;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.contact-info {
+  background: var(--green);
+  color: white;
+  padding: 35px;
+  border-radius: 10px;
+}
+
+.contact-info h3 {
+  color: var(--gold);
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin: 17px 0;
+  line-height: 1.8;
+}
+
+.contact-form {
+  background: #f4f7f2;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.contact-form h3 {
+  color: var(--green);
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce4dc;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  font: inherit;
+  outline-color: var(--gold);
+}
+
+.contact-form textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+.contact-form button {
+  border: none;
+  width: 100%;
+  font-size: 15px;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  padding: 55px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 35px;
+}
+
+footer h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+footer p, footer a {
+  color: #c4d0c6;
+  font-size: 14px;
+  line-height: 2;
+  display: block;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #ffffff20;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #b9c7bd;
+}
+
+.floating-whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #18b75a;
+  color: white;
+  padding: 15px 19px;
+  border-radius: 40px;
+  z-index: 200;
+  box-shadow: 0 5px 20px #0003;
+  font-weight: bold;
+}
+
+@media(max-width: 900px) {
+  .vegetable-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
-  nav a {
-    display: inline-block;
-    margin: 8px;
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
-  .hero {
-    min-height: 480px;
-    padding: 40px 6%;
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
-  .about,.vegetables,.contact {
-    padding: 55px 6%;
+}
+
+@media(max-width: 650px) {
+  .menu-btn { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: var(--green);
+    flex-direction: column;
+    padding: 20px;
   }
+  .nav-links.show { display: flex; }
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .vegetable-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .veg-card img { height: 145px; }
+  .business-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .gallery-grid img { height: 160px; }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero { min-height: 570px; }
+  .section { padding: 65px 0; }
+}
+
+@media(max-width: 380px) {
+  .vegetable-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">
+  <div class="container">
+    <span>Vegetable Wholesale & Aadhatiya Business</span>
+    <span>Sonkher Kerli, Alwar, Rajasthan</span>
+  </div>
+</div>
+
 <header>
-  <div class="logo">🌿 ROOPCHAND SAINI</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#vegetables">Vegetables</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="container navbar">
+    <div class="logo">
+      ROOPCHAND SAINI
+      <small>WHOLESALE VEGETABLES</small>
+    </div>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#catalog">Vegetables</a>
+      <a href="#business">Business</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
+<main>
+
 <section class="hero" id="home">
-  <div class="hero-content">
-    <h3>WELCOME TO OUR BUSINESS</h3>
-    <h1>ROOPCHAND SAINI</h1>
-    <h2>Vegetable Wholesale & Aadhatiya</h2>
-    <p>
-      ताजी सब्जियों का थोक व्यापार और आढ़त का भरोसेमंद केंद्र।
-      Fresh Vegetables, Wholesale Business & Aadhatiya.
-    </p>
-    <a class="btn" href="tel:9214968049">Call Now</a>
-    <a class="btn whatsapp" href="https://wa.me/919214968049">WhatsApp</a>
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">WELCOME TO OUR BUSINESS</div>
+      <h1>ROOPCHAND <span>SAINI</span></h1>
+      <h2>Vegetable Wholesale & Aadhatiya</h2>
+      <p>
+        A business dedicated to vegetable wholesale trading
+        and Aadhatiya services. Explore our vegetable categories
+        and connect with us for business enquiries.
+      </p>
+
+      <div class="buttons">
+        <a class="btn btn-gold" href="#catalog">Explore Vegetables</a>
+        <a class="btn btn-outline" href="#contact">Contact Our Business</a>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="about" id="about">
-  <h2>हमारे बारे में | About Us</h2>
-  <p>
-    Roopchand Saini की दुकान पर सभी प्रकार की सब्जियों का
-    थोक व्यापार और आढ़त का काम किया जाता है।
-    हमारा उद्देश्य व्यापारियों और ग्राहकों को अच्छी सेवा देना है।
-  </p>
-</section>
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900"
+           alt="Fresh vegetable market">
+    </div>
 
-<section class="vegetables" id="vegetables">
-  <h2>हमारी सब्जियाँ | Our Vegetables</h2>
-  <p>सभी प्रकार की ताजी और मौसमी सब्जियाँ।</p>
+    <div class="about-content">
+      <div class="eyebrow">ABOUT OUR BUSINESS</div>
+      <h2>A Place for Vegetable Wholesale & Trading</h2>
 
-  <div class="grid">
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500" alt="Potato">
-      <h3>आलू | Potato</h3>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1508747703725-719777637510?w=500" alt="Onion">
-      <h3>प्याज | Onion</h3>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500" alt="Tomato">
-      <h3>टमाटर | Tomato</h3>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500" alt="Greens">
-      <h3>हरी सब्जियाँ | Greens</h3>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=500" alt="Carrot">
-      <h3>गाजर | Carrot</h3>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=500" alt="Cauliflower">
-      <h3>गोभी | Cauliflower</h3>
+      <p>
+        Welcome to Roopchand Saini, a vegetable wholesale
+        and Aadhatiya business located in Sonkher Kerli,
+        Alwar, Rajasthan.
+      </p>
+
+      <p>
+        Our business focuses on vegetable trading and
+        Aadhatiya-related activities. We welcome enquiries
+        from farmers, traders, retailers and other interested
+        business customers.
+      </p>
+
+      <p>
+        We aim to make business communication simple and
+        provide a convenient point of contact for vegetable
+        trading enquiries.
+      </p>
+
+      <ul class="check-list">
+        <li>Vegetable wholesale business</li>
+        <li>Aadhatiya trading activities</li>
+        <li>Multiple vegetable categories</li>
+        <li>Direct business communication</li>
+        <li>Located in Alwar, Rajasthan</li>
+      </ul>
+
+      <a class="btn btn-gold" href="#contact">Get In Touch</a>
     </div>
   </div>
-  <p>इसके अलावा अन्य सभी मौसमी सब्जियाँ भी उपलब्ध हैं।</p>
 </section>
 
-<section class="business">
-  <h2>Our Business</h2>
-  <div class="business-grid">
-    <div>
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat">
+      <h3>30+</h3>
+      <p>Vegetable Categories</p>
+    </div>
+    <div class="stat">
       <h3>Wholesale</h3>
-      <p>सब्जियों का थोक व्यापार</p>
+      <p>Business Activity</p>
     </div>
-    <div>
+    <div class="stat">
       <h3>Aadhatiya</h3>
-      <p>सब्जियों की आढ़त का काम</p>
+      <p>Trading Activity</p>
     </div>
-    <div>
-      <h3>Fresh Vegetables</h3>
-      <p>सभी प्रकार की सब्जियाँ</p>
+    <div class="stat">
+      <h3>Alwar</h3>
+      <p>Business Location</p>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <h2>Contact Us</h2>
-  <h3>ROOPCHAND SAINI</h3>
-  <p>📍 Sonkher Kherli, Alwar, Rajasthan</p>
-  <p>📞 9214968049</p>
-  <a class="btn" href="tel:9214968049">Call Us</a>
-  <a class="btn whatsapp" href="https://wa.me/919214968049">WhatsApp Us</a>
+<section class="section catalog" id="catalog">
+  <div class="container">
+    <div class="section-title">
+      <span>OUR VEGETABLE COLLECTION</span>
+      <h2>Explore Vegetable Categories</h2>
+      <p>
+        Explore a wide variety of common vegetables and seasonal
+        produce categories. Contact us for current availability
+        and wholesale rates.
+      </p>
+    </div>
+
+    <div class="search-box">
+      <input id="searchInput" type="search"
+             placeholder="Search vegetables...">
+      <button onclick="searchVegetables()">Search</button>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="root">Root Vegetables</button>
+      <button class="filter-btn" data-filter="green">Green Vegetables</button>
+      <button class="filter-btn" data-filter="fruit">Fruit Vegetables</button>
+      <button class="filter-btn" data-filter="other">Other Vegetables</button>
+    </div>
+
+    <div class="vegetable-grid" id="vegetableGrid">
+
+      <article class="veg-card" data-category="root" data-name="potato">
+        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500" alt="Potatoes">
+        <div class="veg-info">
+          <h3>Potato</h3><p>Fresh potato category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="other" data-name="onion">
+        <img src="https://images.unsplash.com/photo-1508747703725-719777637510?w=500" alt="Onions">
+        <div class="veg-info">
+          <h3>Onion</h3><p>Onion trading category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="tomato">
+        <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500" alt="Tomatoes">
+        <div class="veg-info">
+          <h3>Tomato</h3><p>Fresh tomato category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="spinach">
+        <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=500" alt="Spinach">
+        <div class="veg-info">
+          <h3>Spinach</h3><p>Leafy green vegetables</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="root" data-name="carrot">
+        <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=500" alt="Carrots">
+        <div class="veg-info">
+          <h3>Carrot</h3><p>Root vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="cabbage">
+        <img src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=500" alt="Cabbage">
+        <div class="veg-info">
+          <h3>Cabbage</h3><p>Fresh cabbage category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="cauliflower">
+        <img src="https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=500" alt="Cauliflower">
+        <div class="veg-info">
+          <h3>Cauliflower</h3><p>Seasonal vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="cucumber">
+        <img src="https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=500" alt="Cucumber">
+        <div class="veg-info">
+          <h3>Cucumber</h3><p>Fresh cucumber category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="capsicum">
+        <img src="https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=500" alt="Capsicum">
+        <div class="veg-info">
+          <h3>Capsicum</h3><p>Fresh capsicum category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="brinjal">
+        <img src="https://images.unsplash.com/photo-1659261200821-8b4e6a6c4f2c?w=500" alt="Brinjal">
+        <div class="veg-info">
+          <h3>Brinjal</h3><p>Brinjal trading category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="green chilli">
+        <img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=500" alt="Green chilli">
+        <div class="veg-info">
+          <h3>Green Chilli</h3><p>Fresh chilli category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="root" data-name="radish">
+        <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=500" alt="Radish">
+        <div class="veg-info">
+          <h3>Radish</h3><p>Root vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="root" data-name="beetroot">
+        <img src="https://images.unsplash.com/photo-1570586437263-ab629fccc818?w=500" alt="Beetroot">
+        <div class="veg-info">
+          <h3>Beetroot</h3><p>Root vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="fenugreek">
+        <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?w=500" alt="Leafy vegetables">
+        <div class="veg-info">
+          <h3>Fenugreek Leaves</h3><p>Leafy vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="bottle gourd">
+        <img src="https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?w=500" alt="Bottle gourd">
+        <div class="veg-info">
+          <h3>Bottle Gourd</h3><p>Fresh gourd category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="bitter gourd">
+        <img src="https://images.unsplash.com/photo-1605197378325-6c5f5e9b1b1e?w=500" alt="Bitter gourd">
+        <div class="veg-info">
+          <h3>Bitter Gourd</h3><p>Fresh gourd category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="pumpkin">
+        <img src="https://images.unsplash.com/photo-1570586437263-ab629fccc818?w=500" alt="Pumpkin">
+        <div class="veg-info">
+          <h3>Pumpkin</h3><p>Seasonal produce category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="okra">
+        <img src="https://images.unsplash.com/photo-1425543103986-22abb7d7e8d2?w=500" alt="Okra">
+        <div class="veg-info">
+          <h3>Okra</h3><p>Fresh okra category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="other" data-name="garlic">
+        <img src="https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?w=500" alt="Garlic">
+        <div class="veg-info">
+          <h3>Garlic</h3><p>Garlic trading category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="other" data-name="ginger">
+        <img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f2?w=500" alt="Ginger">
+        <div class="veg-info">
+          <h3>Ginger</h3><p>Ginger trading category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="peas">
+        <img src="https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=500" alt="Peas">
+        <div class="veg-info">
+          <h3>Green Peas</h3><p>Seasonal vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="broccoli">
+        <img src="https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=500" alt="Broccoli">
+        <div class="veg-info">
+          <h3>Broccoli</h3><p>Green vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="beans">
+        <img src="https://images.unsplash.com/photo-1567375698348-5d9d5ae99de0?w=500" alt="Beans">
+        <div class="veg-info">
+          <h3>Green Beans</h3><p>Fresh beans category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="root" data-name="sweet potato">
+        <img src="https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?w=500" alt="Sweet potato">
+        <div class="veg-info">
+          <h3>Sweet Potato</h3><p>Root vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="corn">
+        <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=500" alt="Corn">
+        <div class="veg-info">
+          <h3>Sweet Corn</h3><p>Fresh corn category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="other" data-name="lemon">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=500" alt="Lemon">
+        <div class="veg-info">
+          <h3>Lemon</h3><p>Citrus produce category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="ridge gourd">
+        <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=500" alt="Gourd">
+        <div class="veg-info">
+          <h3>Ridge Gourd</h3><p>Gourd vegetable category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="fruit" data-name="pointed gourd">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500" alt="Vegetables">
+        <div class="veg-info">
+          <h3>Pointed Gourd</h3><p>Seasonal produce category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="green" data-name="lettuce">
+        <img src="https://images.unsplash.com/photo-1556801712-76c8eb07bbc9?w=500" alt="Lettuce">
+        <div class="veg-info">
+          <h3>Lettuce</h3><p>Leafy green category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="other" data-name="coriander">
+        <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=500" alt="Coriander">
+        <div class="veg-info">
+          <h3>Coriander</h3><p>Fresh herb category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+      <article class="veg-card" data-category="other" data-name="mint">
+        <img src="https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?w=500" alt="Mint">
+        <div class="veg-info">
+          <h3>Mint</h3><p>Fresh herb category</p>
+          <a href="#contact">Enquire for rates →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="empty" id="emptyMessage">No matching vegetables found.</p>
+  </div>
 </section>
+
+<section class="section business" id="business">
+  <div class="container">
+    <div class="section-title">
+      <span>WHAT WE DO</span>
+      <h2>Our Business Activities</h2>
+      <p>
+        Vegetable wholesale and Aadhatiya business information
+        for farmers, traders and business customers.
+      </p>
+    </div>
+
+    <div class="business-grid">
+      <div class="business-card">
+        <div class="icon">🥔</div>
+        <h3>Vegetable Wholesale</h3>
+        <p>
+          Wholesale vegetable trading enquiries covering
+          multiple vegetable categories and seasonal produce.
+          Contact us for current rates and availability.
+        </p>
+      </div>
+
+      <div class="business-card">
+        <div class="icon">🤝</div>
+        <h3>Aadhatiya Services</h3>
+        <p>
+          Information and contact for Aadhatiya-related
+          vegetable trading activities. Discuss your
+          business requirements directly with us.
+        </p>
+      </div>
+
+      <div class="business-card">
+        <div class="icon">🌱</div>
+        <h3>Seasonal Produce</h3>
+        <p>
+          Different vegetables are associated with different
+          seasons. Contact us to enquire about current
+          seasonal produce.
+        </p>
+      </div>
+
+      <div class="business-card">
+        <div class="icon">🚚</div>
+        <h3>Trade Enquiries</h3>
+        <p>
+          Contact our business for discussions about
+          wholesale quantities, purchasing requirements
+          and trading arrangements.
+        </p>
+      </div>
+
+      <div class="business-card">
+        <div class="icon">👨‍🌾</div>
+        <h3>Farmer Enquiries</h3>
+        <p>
+          Farmers can contact us to discuss vegetable
+          trading and Aadhatiya-related business enquiries.
+        </p>
+      </div>
+
+      <div class="business-card">
+        <div class="icon">🏪</div>
+        <h3>Retailer Enquiries</h3>
+        <p>
+          Retailers and shop owners can contact us to
+          discuss wholesale vegetable requirements.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <span>BUSINESS INFORMATION</span>
+      <h2>How to Connect With Us</h2>
+      <p>Simple steps to make a business enquiry.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process">
+        <div class="number">01</div>
+        <h3>Explore</h3>
+        <p>Browse vegetable categories on our website.</p>
+      </div>
+
+      <div class="process">
+        <div class="number">02</div>
+        <h3>Contact</h3>
+        <p>Call or send a WhatsApp message.</p>
+      </div>
+
+      <div class="process">
+        <div class="number">03</div>
+        <h3>Discuss</h3>
+        <p>Discuss your quantity and trading requirements.</p>
+      </div>
+
+      <div class="process">
+        <div class="number">04</div>
+        <h3>Confirm</h3>
+        <p>Confirm availability, rates and arrangements directly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <div class="section-title">
+      <span>PHOTO COLLECTION</span>
+      <h2>Vegetable Market Gallery</h2>
+      <p>
+        A visual collection of fresh produce and vegetable
+        market photography.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=700" alt="Vegetable market">
+      <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=700" alt="Fresh greens">
+      <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=700" alt="Potatoes">
+      <img src="https://images.unsplash.com/photo-1508747703725-719777637510?w=700" alt="Onions">
+      <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=700" alt="Tomatoes">
+      <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=700" alt="Carrots">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <span>WHY CONTACT US</span>
+      <h2>Our Business Approach</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>🌿 Multiple Categories</h3>
+        <p>Explore different vegetable and seasonal produce categories.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>🤝 Direct Communication</h3>
+        <p>Discuss your business requirements directly by phone or WhatsApp.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>📍 Local Business</h3>
+        <p>Find our business contact details and location in Alwar, Rajasthan.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>📦 Wholesale Enquiries</h3>
+        <p>Contact us to discuss wholesale purchasing requirements.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>🧺 Aadhatiya Business</h3>
+        <p>Connect with us for Aadhatiya-related trading discussions.</p>
+      </div>
+
+      <div class="why-card">
+        <h3>📞 Easy Contact</h3>
+        <p>Use our direct calling and WhatsApp contact options.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <div class="eyebrow">ROOPCHAND SAINI</div>
+    <h2>Let's Connect for Business</h2>
+    <p>
+      Looking for vegetable wholesale information or
+      Aadhatiya business enquiries? Contact us directly
+      to discuss your requirements.
+    </p>
+
+    <div class="buttons" style="justify-content:center">
+      <a class="btn btn-gold" href="tel:9660255822">Call 9660255822</a>
+      <a class="btn btn-green"
+         href="https://wa.me/919660255822">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <span>HELP CENTRE</span>
+      <h2>Frequently Asked Questions</h2>
+      <p>Some common questions about our business.</p>
+    </div>
+
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <div class="faq-question">
+          What type of business is this?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Roopchand Saini is a vegetable wholesale and
+          Aadhatiya business located in Sonkher Kerli,
+          Alwar, Rajasthan.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Which vegetables are included?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          The website displays various common vegetable
+          categories. Please contact us to confirm actual
+          availability.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          How can I enquire about wholesale rates?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Call 9660255822 or send a WhatsApp message
+          to enquire about current rates.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Where is the business located?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Sonkher Kerli, Alwar, Rajasthan.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Can retailers and traders contact the business?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Yes. Retailers, traders and other interested
+          business customers can contact us for enquiries.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-title">
+      <span>CONTACT INFORMATION</span>
+      <h2>Contact Roopchand Saini</h2>
+      <p>
+        Get in touch for vegetable wholesale and
+        Aadhatiya business enquiries.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>ROOPCHAND SAINI</h3>
+
+        <p>
+          <strong>Business:</strong><br>
+          Vegetable Wholesale & Aadhatiya
+        </p>
+
+        <p>
+          <strong>Address:</strong><br>
+          Sonkher Kerli, Alwar, Rajasthan, India
+        </p>
+
+        <p>
+          <strong>Phone:</strong><br>
+          9660255822
+        </p>
+
+        <p>
+          <strong>Business Enquiries:</strong><br>
+          Call or WhatsApp for current rates,
+          availability and trading discussions.
+        </p>
+
+        <div class="buttons">
+          <a class="btn btn-gold" href="tel:9660255822">Call Now</a>
+          <a class="btn btn-green"
+             href="https://wa.me/919660255822">WhatsApp</a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Send a Business Enquiry</h3>
+
+        <input id="customerName" type="text"
+               placeholder="Your Full Name" required>
+
+        <input id="customerPhone" type="tel"
+               placeholder="Your Phone Number" required>
+
+        <input id="vegetableName" type="text"
+               placeholder="Vegetable Name">
+
+        <textarea id="customerMessage"
+                  placeholder="Write your enquiry here..."
+                  required></textarea>
+
+        <button class="btn btn-gold" type="submit">
+          Send Enquiry on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
 
 <footer>
-  <h3>ROOPCHAND SAINI</h3>
-  <p>Vegetable Wholesale & Aadhatiya</p>
-  <p>Sonkher Kerli, Alwar, Rajasthan</p>
-  <p>© 2026 All Rights Reserved</p>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>ROOPCHAND SAINI</h3>
+        <p>
+          Vegetable Wholesale & Aadhatiya Business.
+          Contact us for business enquiries, wholesale
+          information and vegetable trading discussions.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#catalog">Vegetables</a>
+        <a href="#business">Our Business</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Contact Details</h3>
+        <p>Sonkher Kherli</p>
+        <p>Alwar, Rajasthan</p>
+        <p>9660255833</p>
+        <a href="tel:9660255822">Call Our Business</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Roopchand Saini. All Rights Reserved.
+    </div>
+  </div>
 </footer>
 
+<a class="floating-whatsapp"
+   href="https://wa.me/919660255822"
+   target="_blank">
+   WhatsApp
+</a>
+
 <script>
-document.addEventListener("DOMContentLoaded", function() {
-  console.log("Roopchand Saini Website Loaded Successfully!");
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("show");
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("show");
+  });
+});
+
+// Vegetable search
+const searchInput = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".veg-card");
+const emptyMessage = document.getElementById("emptyMessage");
+
+let activeFilter = "all";
+
+function searchVegetables() {
+  const search = searchInput.value.toLowerCase().trim();
+  let visibleCount = 0;
+
+  cards.forEach(function(card) {
+    const name = card.dataset.name;
+    const category = card.dataset.category;
+
+    const matchesSearch = name.includes(search);
+    const matchesFilter =
+      activeFilter === "all" || category === activeFilter;
+
+    if(matchesSearch && matchesFilter) {
+      card.style.display = "block";
+      visibleCount++;
+    } else {
+      card.style.display = "none";
+    }
+  });
+
+  emptyMessage.style.display =
+    visibleCount === 0 ? "block" : "none";
+}
+
+searchInput.addEventListener("input", searchVegetables);
+
+// Category filters
+document.querySelectorAll(".filter-btn").forEach(function(button) {
+  button.addEventListener("click", function() {
+    document.querySelectorAll(".filter-btn").forEach(function(btn) {
+      btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+    activeFilter = button.dataset.filter;
+    searchVegetables();
+  });
+});
+
+// FAQ accordion
+document.querySelectorAll(".faq-question").forEach(function(question) {
+  question.addEventListener("click", function() {
+    const item = question.parentElement;
+    item.classList.toggle("open");
+
+    const symbol = question.querySelector("span");
+    symbol.textContent = item.classList.contains("open") ? "−" : "+";
+  });
+});
+
+// WhatsApp enquiry form
+document.getElementById("contactForm").addEventListener("submit",
+function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const vegetable = document.getElementById("vegetableName").value.trim();
+  const message = document.getElementById("customerMessage").value.trim();
+
+  if(!name || !phone || !message) {
+    alert("Please complete all required fields.");
+    return;
+  }
+
+  const text =
+    "Business Enquiry - Roopchand Saini\n\n" +
+    "Name: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Vegetable: " + (vegetable || "Not specified") + "\n" +
+    "Message: " + message;
+
+  const url =
+    "https://wa.me/919660255822?text=" +
+    encodeURIComponent(text);
+
+  window.open(url, "_blank");
 });
 </script>
 
