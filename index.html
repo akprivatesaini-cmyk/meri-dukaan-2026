@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roopchand Saini | Vegetable Wholesale</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f8f2;
+}
+header {
+  background: #123c28;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo {
+  color: #e8c66a;
+  font-size: 23px;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+nav a:hover { color: #e8c66a; }
+
+.hero {
+  min-height: 570px;
+  background:
+    linear-gradient(90deg,#092f20dd,#00000044),
+    url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600")
+    center/cover;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  color: white;
+}
+.hero-content { max-width: 650px; }
+.hero h1 {
+  color: #f0d27a;
+  font-size: clamp(38px,6vw,65px);
+  margin: 20px 0;
+}
+.hero h2 { font-size: 26px; }
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+.btn {
+  display: inline-block;
+  background: #d9ae45;
+  color: #173a27;
+  padding: 14px 23px;
+  margin: 25px 8px 0 0;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.whatsapp {
+  background: #20bd65;
+  color: white;
+}
+.about,.vegetables,.contact {
+  padding: 75px 8%;
+  text-align: center;
+}
+section h2 {
+  color: #17472e;
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+.about p,.vegetables>p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.9;
+  color: #666;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+  margin: 40px 0;
+}
+.card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #00000012;
+  transition: .3s;
+}
+.card:hover { transform: translateY(-7px); }
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+.card h3 {
+  color: #17472e;
+  padding: 20px;
+}
+.business {
+  background: #17472e;
+  padding: 75px 8%;
+  text-align: center;
+  color: white;
+}
+.business h2,.business h3 { color: #f0d27a; }
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+.business-grid div {
+  padding: 30px;
+  background: #ffffff12;
+  border: 1px solid #ffffff30;
+  border-radius: 12px;
+}
+.business-grid p { margin-top: 12px; }
+.contact { background: white; }
+.contact h3 {
+  color: #17472e;
+  margin: 20px;
+}
+.contact p { line-height: 2.2; }
+footer {
+  background: #102d20;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  line-height: 2;
+}
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+  .hero {
+    min-height: 480px;
+    padding: 40px 6%;
+  }
+  .about,.vegetables,.contact {
+    padding: 55px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌿 ROOPCHAND SAINI</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#vegetables">Vegetables</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h3>WELCOME TO OUR BUSINESS</h3>
+    <h1>ROOPCHAND SAINI</h1>
+    <h2>Vegetable Wholesale & Aadhatiya</h2>
+    <p>
+      ताजी सब्जियों का थोक व्यापार और आढ़त का भरोसेमंद केंद्र।
+      Fresh Vegetables, Wholesale Business & Aadhatiya.
+    </p>
+    <a class="btn" href="tel:9214968049">Call Now</a>
+    <a class="btn whatsapp" href="https://wa.me/919214968049">WhatsApp</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>हमारे बारे में | About Us</h2>
+  <p>
+    Roopchand Saini की दुकान पर सभी प्रकार की सब्जियों का
+    थोक व्यापार और आढ़त का काम किया जाता है।
+    हमारा उद्देश्य व्यापारियों और ग्राहकों को अच्छी सेवा देना है।
+  </p>
+</section>
+
+<section class="vegetables" id="vegetables">
+  <h2>हमारी सब्जियाँ | Our Vegetables</h2>
+  <p>सभी प्रकार की ताजी और मौसमी सब्जियाँ।</p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500" alt="Potato">
+      <h3>आलू | Potato</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1508747703725-719777637510?w=500" alt="Onion">
+      <h3>प्याज | Onion</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500" alt="Tomato">
+      <h3>टमाटर | Tomato</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500" alt="Greens">
+      <h3>हरी सब्जियाँ | Greens</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=500" alt="Carrot">
+      <h3>गाजर | Carrot</h3>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=500" alt="Cauliflower">
+      <h3>गोभी | Cauliflower</h3>
+    </div>
+  </div>
+  <p>इसके अलावा अन्य सभी मौसमी सब्जियाँ भी उपलब्ध हैं।</p>
+</section>
+
+<section class="business">
+  <h2>Our Business</h2>
+  <div class="business-grid">
+    <div>
+      <h3>Wholesale</h3>
+      <p>सब्जियों का थोक व्यापार</p>
+    </div>
+    <div>
+      <h3>Aadhatiya</h3>
+      <p>सब्जियों की आढ़त का काम</p>
+    </div>
+    <div>
+      <h3>Fresh Vegetables</h3>
+      <p>सभी प्रकार की सब्जियाँ</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <h3>ROOPCHAND SAINI</h3>
+  <p>📍 Sonkher Kherli, Alwar, Rajasthan</p>
+  <p>📞 9214968049</p>
+  <a class="btn" href="tel:9214968049">Call Us</a>
+  <a class="btn whatsapp" href="https://wa.me/919214968049">WhatsApp Us</a>
+</section>
+
+<footer>
+  <h3>ROOPCHAND SAINI</h3>
+  <p>Vegetable Wholesale & Aadhatiya</p>
+  <p>Sonkher Kerli, Alwar, Rajasthan</p>
+  <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  console.log("Roopchand Saini Website Loaded Successfully!");
+});
+</script>
+
+</body>
+</html>
